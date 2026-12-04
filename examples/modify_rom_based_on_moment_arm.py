@@ -11,9 +11,7 @@ TODO: This example should also show how to modify the range of motion of a model
 """
 
 from biobuddy import BiomechanicalModelReal, Sign
-from biobuddy.model_modifiers.modify_rom_based_on_moment_arm import (
-    MuscleMomentArmAnalyzer,
-)
+from biobuddy import MuscleMomentArmAnalyzer
 import numpy as np
 from pathlib import Path
 
